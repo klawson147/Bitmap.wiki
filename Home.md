@@ -7,5 +7,5 @@
 <br><br>
 
 <a><b>Inverse Image Output</b></a><br>
-<a href='http://postimage.org/' target='_blank'><img src='http://s11.postimg.org/46p8p9lar/wiki3.jpg' border='0' alt="wiki3" /></a><br /><a target='_blank' href='http://postimage.org/'>photo uploading websites</a><br /><br />
+<a href='http://postimage.org/' target='_blank'><img src='http://s11.postimg.org/46p8p9lar/wiki3.jpg' border='0' alt="wiki3" /></a><br />
 
